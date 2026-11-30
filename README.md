@@ -48,7 +48,7 @@
 ### Conéctate conmigo
 
 <p align="center">
-  <a href="https://portafolio-josel-24a3a.web.app/">
+  <a href="https://josereyes.web.app/">
     <img src="https://img.shields.io/badge/Portafolio-36BCF7?style=for-the-badge&logo=googlechrome&logoColor=white"/>
   </a>
   <a href="mailto:josereyesmartinez1304@gmail.com">
